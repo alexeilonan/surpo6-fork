@@ -8,3 +8,4 @@ export const min = (a: number, b: number) => Math.min(a, b)
 export const max = (a: number, b: number) => Math.max(a, b)
 export const avg = (a: number, b: number) => (a + b) / 2
 export const diff = (a: number, b: number) => Math.abs(a - b)
+export const square = (a: number) => a ** 2
