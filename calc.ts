@@ -10,3 +10,4 @@ export const avg = (a: number, b: number) => (a + b) / 2
 export const diff = (a: number, b: number) => Math.abs(a - b)
 export const square = (a: number) => a ** 2
 export const cube = (a: number) => a ** 3
+export const abs = (a: number) => Math.abs(a)
